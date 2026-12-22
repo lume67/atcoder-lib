@@ -1,0 +1,3 @@
+# Python が自動で作るキャッシュ
+__pycache__/
+*.pyc
